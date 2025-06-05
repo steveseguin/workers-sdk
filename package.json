@@ -28,7 +28,7 @@
 	},
 	"dependencies": {
 		"@changesets/changelog-github": "^0.4.5",
-		"@changesets/cli": "^2.22.0",
+		"@changesets/cli": "^2.29.4",
 		"@types/jest": "^28.1.6",
 		"@types/node": "^16.11.11",
 		"@typescript-eslint/eslint-plugin": "^5.46.0",
@@ -49,7 +49,7 @@
 		"prettier-plugin-packagejson": "^2.2.18",
 		"rimraf": "^3.0.2",
 		"typescript": "^4.8.4",
-		"vite": "^4.0.4",
+		"vite": "^4.5.14",
 		"vitest": "^0.26.3"
 	},
 	"devDependencies": {
