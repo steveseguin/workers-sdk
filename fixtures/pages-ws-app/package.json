@@ -13,7 +13,7 @@
 		"test:ci": "npx vitest"
 	},
 	"devDependencies": {
-		"ws": "^8.8.0"
+		"ws": "^8.17.1"
 	},
 	"engines": {
 		"node": ">=14"
