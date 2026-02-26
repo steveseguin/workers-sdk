@@ -10,7 +10,7 @@
 		"test:ci": "npx vitest"
 	},
 	"devDependencies": {
-		"undici": "^5.9.1"
+		"undici": "^6.23.0"
 	},
 	"engines": {
 		"node": ">=16.13"
