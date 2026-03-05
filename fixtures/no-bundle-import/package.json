@@ -9,6 +9,6 @@
 	},
 	"devDependencies": {
 		"get-port": "^6.1.2",
-		"wrangler": "^2.15.0"
+		"wrangler": "^4.70.0"
 	}
 }
